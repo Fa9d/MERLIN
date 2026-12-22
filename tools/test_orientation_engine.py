@@ -1,23 +1,18 @@
-﻿"""Test runner du moteur d'orientation MERLIN."""
+﻿"""Test runner du moteur d'orientation MERLIN (version active)."""
 import yaml
 from pathlib import Path
 from orientation_engine import MoteurOrientation
 
-BASE = Path("_archives/intrants/05_PREUVES_SOURCES/CORPUS/ORIENTATION_PARCOURS_ACCES")
-moteur = MoteurOrientation(
-    BASE / "PORTES_ENTREE/SOIN__referentiel__regles-triage-sante-mentale-qc__2026-04-19.yaml",
-    BASE / "PORTES_ENTREE/SOIN__referentiel__services-orientation-sante-mentale-qc__2026-04-19.yaml",
-)
-tests = yaml.safe_load(
-    (BASE / "SUIVI_ISSUES/SOIN__tests__cas-triage-sante-mentale-qc__2026-04-19.yaml").read_text(encoding="utf-8")
-)
+BASE = Path("_admin/orientation")
+moteur = MoteurOrientation(BASE / "regles-triage.yaml", BASE / "services-orientation.yaml")
+tests = yaml.safe_load((BASE / "cas-triage.yaml").read_text(encoding="utf-8"))
 
-ok = fail = gap = 0
+ok = fail = 0
 for cas in tests["cas_tests"]:
     attendus = cas.get("regles_attendues") or []
     if not attendus:
-        print(f"  GAP  {cas['id']} - aucune regle attendue (a decider)")
-        gap += 1
+        print(f"  FAIL {cas['id']} - aucune regle attendue")
+        fail += 1
         continue
     res = moteur.orienter(cas["signaux"])
     if res is None:
@@ -41,4 +36,4 @@ for cas in tests["cas_tests"]:
     print(f"  OK   {cas['id']} -> {res.regle_id} ({res.priorite}) -> {res.service_primaire}")
     ok += 1
 
-print(f"\n{ok} OK, {fail} FAIL, {gap} GAP")
+print(f"\n{ok} OK, {fail} FAIL")
