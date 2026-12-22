@@ -1,0 +1,21 @@
+﻿{
+  "id": "C-APPARTENANCE",
+  "titre": "Appartenance",
+  "definition": "Le sentiment d'être de quelque part — et ce que ça fait quand il manque. L'appartenance n'est pas une essence : elle se construit, se transmet, se perd, se retrouve. Au Québec, elle est traversée par l'histoire, la langue, le territoire et les ruptures.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "sources_corpus": [
+    "HIST__sulte__histoire-des-canadiens__1882",
+    "HIST__leforge__memoirs-white-crow-indian__1928",
+    "CULT__dube__zone__1956",
+    "GENE__anon__origines-familiales-pionniers-quebec"
+  ],
+  "fondements": [],
+  "garde_fous": [
+    "L'appartenance n'est pas un critère d'inclusion ou d'exclusion dans le service",
+    "Aucune inférence sur l'appartenance d'une personne à partir de son origine ou de son parcours",
+    "Le concept éclaire une trajectoire ; il ne juge pas si la personne « appartient » assez"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}

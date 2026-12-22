@@ -1,0 +1,18 @@
+﻿{
+  "id": "C-ARCHETYPES-JUNG",
+  "titre": "Archétypes",
+  "definition": "Grille de représentation des besoins et des émotions — les archétypes comme formes universelles qui donnent une figure au vécu.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "sources_corpus": [],
+  "fondements": [
+    "Jung, Carl Gustav — The Archetypes and the Collective Unconscious (Collected Works, Vol. 9, Part 1, 1968)"
+  ],
+  "garde_fous": [
+    "L'archétype est une grille de lecture proposée, jamais une vérité sur la personne",
+    "La personne valide ou réfute (« ça résonne / ça ne résonne pas »)",
+    "Usage interne uniquement — la grille ne sort pas dans les rapports clients"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}

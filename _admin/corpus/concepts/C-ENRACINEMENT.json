@@ -1,0 +1,20 @@
+﻿{
+  "id": "C-ENRACINEMENT",
+  "titre": "Enracinement",
+  "definition": "Nous sommes de la terre d'où nous venons ; les racines sont indissociables de l'être. L'appartenance profonde se transmet et se reconnaît dans le territoire qui nous porte.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "sources_corpus": [
+    "AUTO__leland__algonquin-legends-new-england__1884",
+    "AUTO__schoolcraft__archives-aboriginal-knowledge__1851",
+    "AUTO__curtis__north-american-indians-selection-photographs"
+  ],
+  "fondements": [],
+  "garde_fous": [
+    "L'enracinement n'est pas un critère d'appartenance au service — toute personne est accompagnée",
+    "Aucune inférence sur l'origine ou le statut migratoire sans consentement distinct",
+    "Le concept éclaire la trajectoire ; il ne classe pas les personnes"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}

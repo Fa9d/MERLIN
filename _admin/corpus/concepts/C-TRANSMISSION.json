@@ -1,0 +1,23 @@
+﻿{
+  "id": "C-TRANSMISSION",
+  "titre": "Transmission transgénérationnelle",
+  "definition": "Ce qui se transmet sans être dit : peurs, loyautés, héritages — à travers les générations, au-delà du récit conscient. Le corps et la mémoire familiale portent ce qui n'a pas été formulé.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "sources_corpus": [
+    "AUTO__leland__algonquin-legends-new-england__1884",
+    "HIST__lahontan__dialogues-avec-sauvage__1703"
+  ],
+  "fondements": [
+    "van der Kolk, Bessel — The Body Keeps the Score (2014)",
+    "Levine, Peter — Waking the Tiger (1997)",
+    "Borges, Jorge Luis — mémoire et transmission (œuvre à préciser)"
+  ],
+  "garde_fous": [
+    "Le concept est une lentille d'analyse, jamais un diagnostic",
+    "Aucune inférence sur une dimension non consentie (origine, famille, etc.)",
+    "La transmission n'est pas une fatalité : le concept ouvre sur ce qui peut se transformer"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}

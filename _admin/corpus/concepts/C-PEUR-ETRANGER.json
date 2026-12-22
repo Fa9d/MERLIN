@@ -1,0 +1,23 @@
+﻿{
+  "id": "C-PEUR-ETRANGER",
+  "titre": "Peur de l'étranger et héritage colonial",
+  "definition": "L'étranger fait peur — et cette peur est une voie d'accès évidente à notre passé colonial. Elle n'est pas une donnée naturelle : elle est héritée, transmise, entretenue. La reconnaître, c'est déjà commencer à la desserrer.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "sources_corpus": [
+    "HIST__lahontan__dialogues-avec-sauvage__1703",
+    "HIST__lahontan__voyages-amerique-septentrionale__1703",
+    "POLQ__anon__racisme-etat-canada-quebec",
+    "PENS__bouchard__nations-cultures-new-world__2008",
+    "PENS__bock-cote__revolution-racialiste__2021"
+  ],
+  "fondements": [],
+  "garde_fous": [
+    "Le concept est une lentille d'analyse — il n'excuse ni ne naturalise la xénophobie",
+    "Il ne classe pas les personnes : il éclaire une dynamique collective, pas un individu",
+    "Aucune inférence sur l'origine ou le statut migratoire sans consentement distinct",
+    "Les positions politiques (Bouchard, Bock-Côté) sont citées comme positions, jamais comme faits"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}

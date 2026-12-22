@@ -1,0 +1,22 @@
+﻿{
+  "id": "C-TERRITOIRE-QC",
+  "titre": "Territoire québécois",
+  "definition": "Le Québec est distinct non seulement par la loi, mais par son territoire : températures, variations, saisonnalité, capacité à produire sa nourriture. Ce territoire n'est pas un décor — il est une matrice qui façonne les rythmes, les nécessités et la manière d'habiter le monde. Le reconnaître, c'est reconnaître ce qui nous porte et ce que nous devons gérer.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "sources_corpus": [
+    "AUTO__leland__algonquin-legends-new-england__1884",
+    "AUTO__schoolcraft__archives-aboriginal-knowledge__1851",
+    "AUTO__voth__oraibi-summer-snake-ceremony__1903",
+    "POLQ__anon__strategie-nationale-adaptation-canada",
+    "POLQ__anon__aires-protegees"
+  ],
+  "fondements": [],
+  "garde_fous": [
+    "Le territoire est un cadre d'analyse, jamais un critère d'appartenance ou d'exclusion",
+    "Aucune inférence sur le lieu de vie ou l'origine sans consentement distinct",
+    "Le concept relie le territoire aux nécessités (se nourrir, se chauffer, se déplacer) sans réduire la personne à son environnement"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+﻿{
+  "id": "C-CYCLES-SAISONS",
+  "titre": "Cycles saisonniers et rythmes du vivant",
+  "definition": "Le vivant suit des cycles — saisons, croissance, repos, retour. Les savoirs des Premières Nations du Québec portent cette lecture cyclique du monde : ce qui se fait à un moment ne se fait pas à un autre. Reconnaître les cycles, c'est reconnaître que la personne aussi a des rythmes, et que la société les ignore souvent.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "sources_corpus": [
+    "AUTO__voth__oraibi-summer-snake-ceremony__1903",
+    "AUTO__fewkes__tusayan-katcinas__1890",
+    "AUTO__anon__traditional-plant-foods-indigenous-canada"
+  ],
+  "fondements": [],
+  "garde_fous": [
+    "Les savoirs sur les cycles sont attribués par nation et par source — jamais génériques",
+    "Le concept ne prescrit pas un rythme : il propose une lecture que la personne valide ou réfute",
+    "Aucune application automatique : le praticien propose, la personne dispose"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}

@@ -1,0 +1,19 @@
+﻿{
+  "id": "C-VIVANT-SOCIETE",
+  "titre": "Le vivant et la société",
+  "definition": "Les maux du vivant viennent de la société, non l'inverse. Le vivant n'est pas malade de lui-même ; il est malade de ce que l'environnement social, colonial et économique a imprimé en lui.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "principe_fondateur": true,
+  "sources_corpus": [],
+  "fondements": [
+    "MERLIN — 00_DOCTRINE (interne, document fondateur)"
+  ],
+  "garde_fous": [
+    "Ce principe est un cadre de lecture, jamais un diagnostic",
+    "Il ne déresponsabilise pas la personne : il déplace le regard, il n'annule pas l'agentivité",
+    "Aucune inférence sur une dimension non consentie"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}

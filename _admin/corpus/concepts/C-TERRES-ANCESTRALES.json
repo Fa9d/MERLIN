@@ -1,0 +1,24 @@
+﻿{
+  "id": "C-TERRES-ANCESTRALES",
+  "titre": "Terres ancestrales et savoirs du Québec",
+  "definition": "Nous sommes sur des terres ancestrales ; cette reconnaissance implique des obligations envers ceux qui les gardent. Les savoirs des Premières Nations du Québec — portés par les anciens et les sages — sont la voie de l'équilibre, de l'identité et des racines profondes, et doivent être appliqués dans la vie ordinaire.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "principe_fondateur": true,
+  "sources_corpus": [
+    "AUTO__leland__algonquin-legends-new-england__1884",
+    "AUTO__schoolcraft__archives-aboriginal-knowledge__1851",
+    "AUTO__seattle__chief-seattle-speech__1887",
+    "AUTO__fewkes__tusayan-katcinas__1890",
+    "AUTO__voth__oraibi-summer-snake-ceremony__1903"
+  ],
+  "fondements": [],
+  "garde_fous": [
+    "Attribution obligatoire : nation, détenteur, protocole — jamais un savoir générique",
+    "Aucun savoir restreint ou protocolaire n'entre dans le corpus",
+    "Le praticien ne parle pas pour les nations : il reconnaît les terres et s'appuie sur des sources attribuées",
+    "Ce concept est une lentille d'analyse, jamais un attribut de personne"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}

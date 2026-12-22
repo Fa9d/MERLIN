@@ -1,0 +1,21 @@
+﻿{
+  "id": "C-ANCIENS-SAGES",
+  "titre": "Aînés et sages comme gardiens du savoir",
+  "definition": "Ce sont les anciens et les sages qui gardent le territoire et le savoir — ceux qui résistent aux affres de la société. Leur rôle n'est pas décoratif : ils sont les dépositaires d'une transmission qui ne passe pas par l'écrit. Les reconnaître, c'est reconnaître une autorité qui n'est pas celle du diplôme ou de l'institution.",
+  "statut": "hypothese",
+  "version": "0.1",
+  "sources_corpus": [
+    "AUTO__curtis__north-american-indians-selection-photographs",
+    "AUTO__lockett__unwritten-literature-hopi__1901",
+    "AUTO__fewkes__tusayan-katcinas__1890"
+  ],
+  "fondements": [],
+  "garde_fous": [
+    "Aucune appropriation : le praticien ne parle pas pour les aînés ni pour les nations",
+    "Attribution obligatoire : nation, détenteur, protocole — un savoir restreint ne s'utilise pas",
+    "Le concept n'institue pas le praticien en sage : il reconnaît une autorité extérieure",
+    "Consentement communautaire requis pour tout usage qui dépasse la référence publique"
+  ],
+  "valide_par": null,
+  "cree_le": "2026-12-22"
+}
