@@ -796,7 +796,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -848,7 +848,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -1342,7 +1342,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -1758,7 +1758,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -2070,7 +2070,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -2174,7 +2174,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -2980,7 +2980,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -3032,7 +3032,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -3422,7 +3422,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -3474,7 +3474,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -5736,7 +5736,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -5762,7 +5762,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -5970,7 +5970,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -6724,7 +6724,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
@@ -7010,7 +7010,7 @@
         "nation":  null,
         "nation_qc":  null,
         "statut_transmission":  null,
-        "statut_epistemique":  "academique_a_qualifier",
+        "statut_epistemique":  "academique",
         "licence":  "a_determiner",
         "usage_autorise":  "reference_seule",
         "source_ids":  [
