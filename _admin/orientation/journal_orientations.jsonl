@@ -1,0 +1,2 @@
+{"ts": "2026-12-22T18:22:04.391831+00:00", "regle_id": "triage_suicide_imminent_qc", "priorite": "critique", "bloque": true}
+{"ts": "2026-12-22T18:22:26.883894+00:00", "regle_id": "triage_psychotherapie_non_urgente_qc", "priorite": "moyenne", "bloque": false}
