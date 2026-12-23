@@ -13,22 +13,28 @@
 Le cout est lineaire : 10 seances coutent 0,55 $, 100 seances coutent 5,50 $.
 Il n'y a pas d'effet d'echelle cache — chaque seance coute le meme prix.
 
-## 2. Les seuils praticien — par palier
+## 2. Les seuils praticien — le modele code
 
-| Palier | Seuil bas | Seuil haut | Taux | Revenu/seance (a 120 $) | Cout/seance | Marge | Cout mensuel max | Stockage audio max (15 j) |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Decouverte | 1 | 40 seances | 20 % | 24 $ | 0,055 $ | 99,77 % | 2,20 $ | 2,3 Go |
-| Croissance | 41 | 100 seances | 17 % | 20,40 $ | 0,055 $ | 99,73 % | 5,50 $ | 5,8 Go |
-| Volume | 101 | 180 seances | 15 % | 18 $ | 0,055 $ | 99,69 % | 9,90 $ | 10,4 Go |
-| Plafond | 181 | 240 seances | 12 % | 14,40 $ | 0,055 $ | 99,62 % | 13,20 $ | 13,9 Go |
+Le modele est celui de billing.py : 5 premieres seances live/mois gratuites,
+puis frais fixes par seance, degressifs au volume.
 
-Le taux baisse quand le volume monte (20 % -> 12 %), mais la marge reste au-dessus de 99 %
-dans tous les paliers. Le seuil de 240 seances/mois correspond au plafond de capacite
-soutenable (50-60 clients actifs). Au-dela, le praticien sort de la zone de durabilite —
-il n'y a pas de palier suivant.
+| Seances/mois (1 h) | Payantes | Frais plein (30) | Frais -20 % | Frais -40 % | Total IVIA | Cout outil (0,055 $/seance) | Marge |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 10 | 5 | 25 $ | 0 | 0 | 25 $ | 0,55 $ | 97,8 % |
+| 40 | 35 | 150 $ | 20 $ | 0 | 170 $ | 2,20 $ | 98,7 % |
+| 100 | 95 | 150 $ | 200 $ | 45 $ | 395 $ | 5,50 $ | 98,6 % |
+| 200 | 195 | 150 $ | 200 $ | 345 $ | 695 $ | 11,00 $ | 98,4 % |
+
+Le seuil de 5 seances gratuites est le meme pour tous les praticiens.
+La degression commence a la 30e seance payante (-20 %) et a la 80e (-40 %).
+La marge reste au-dessus de 97 % dans tous les cas — le cout outil est de 0,055 $/seance.
+
+Le plafond de capacite soutenable (50-60 clients actifs, ~200-240 seances/mois)
+reste la limite naturelle — au-dela, le praticien sort de la zone de durabilite.
 
 Le stockage : meme a 240 seances/mois, l'audio temporaire (13,9 Go) coute 0,35 $/mois —
-negligeable. La transcription longue duree (14,4 Mo/mois) coute 0,0004 $/mois — invisible.
+negligeable. La transcription longue duree (14,4 Mo/mois) coute 0,0004 $/mois.
+
 ## 3. Les seuils client — par palier
 
 | Palier | Depots inclus | Audio inclus | Stockage inclus | Cout au seuil inclus | Prix | Marge au seuil inclus | Seuil de marge 85 % |

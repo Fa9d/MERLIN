@@ -7,15 +7,17 @@
 - Conservation — remplace « credits de conservation ».
 - Depot — un acte d'ecriture ou d'enregistrement dans le Journal (texte, audio, evenement date).
 
-## 1. Cote praticien — par seance
+## 1. Cote praticien — le modele code
 
-| Palier | Clientele active | Prix par seance | Cout par seance | Marge |
-|---|---:|---:|---:|---:|
-| Decouverte | < 50 clients | 5,50 $ | 0,055 $ | 99,0 % |
-| Croissance | 60-150 clients | 4,25 $ | 0,055 $ | 98,7 % |
-| Volume | 150+ clients | 2,75 $ | 0,055 $ | 98,0 % |
+| Element | Valeur |
+|---|---|
+| 5 premieres seances live/mois | Gratuites |
+| Seance live 30 min | 3 $ |
+| Seance live 1 h | 5 $ |
+| Degressif | 1-29 payantes : plein · 30-79 : -20 % · 80+ : -40 % |
 
-Le praticien paie par seance, pas par client.
+Le praticien paie des frais fixes par seance, apres les 5 premieres gratuites.
+Pas de socle mensuel. Voir STRUCTURE_PRATICIEN.md pour le detail du calcul.
 
 ## 2. Le sas d'entree — la premiere seance
 

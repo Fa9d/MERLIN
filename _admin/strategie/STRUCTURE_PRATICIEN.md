@@ -1,27 +1,42 @@
-﻿# STRUCTURE PRATICIEN — IVIA
+# STRUCTURE PRATICIEN — IVIA
 
-## 1. Le modele hybride
+## 1. Le modele reel (celui qui est code)
 
-| Composante | Prix | Ce qu'elle couvre |
-|---|---:|---|
-| Socle (abonnement mensuel) | 79 $/mois | Outil en continu : Journal, plateforme, conservation |
-| Commission degressive | 10 % -> 5 % -> 2,5 % | Traitement par seance : reservation, transcription, resume, stockage |
+Le modele praticien d'IVIA est un modele de frais fixes par seance live,
+avec 5 seances gratuites par mois et une degression au volume.
 
-Le socle garantit un revenu plancher. La commission remunere le service par seance.
+| Element | Valeur |
+|---|---|
+| 5 premieres seances live/mois | Gratuites (0 $) |
+| Seance live 30 min | 3 $ |
+| Seance live 1 h | 5 $ |
+| Degressif | 1-29 payantes : plein · 30-79 : -20 % · 80+ : -40 % |
+| Offres client | enr_rappel 35 $ (async) · seance_live 75 $ (live 30 min / 1 h) |
 
-## 2. La commission degressive
+Le praticien ne paie pas de socle mensuel. Il paie des frais fixes par seance,
+apres les 5 premieres gratuites du mois.
 
-| Palier | Seances/mois | Taux | Commission (a 120 $/seance) |
-|---|---:|---:|---:|
-| Decouverte | 1-10 | 10 % | 12,00 $/seance |
-| Croissance | 11-15 | 5 % | 6,00 $/seance |
-| Volume | 16+ | 2,5 % | 3,00 $/seance |
+## 2. Le calcul (platform_fee_cents)
 
-Taux moyen a 40 seances/mois : 5,6 %.
-Taux effectif (commission + socle) : 7,6 %.
-Comparaison marche : Shespace 20 %, Divan bleu 15 %, Headway ~10 %.
+La fonction platform_fee_cents(duration_min, prior_sessions_this_month) dans
+billing.py applique :
 
-## 3. Les trois services rendus par seance
+- prior_sessions_this_month < 5 -> 0 $ (seance gratuite)
+- sinon : base = 3 $ (30 min) ou 5 $ (1 h)
+- payante_index = prior - 5 + 1 (1-based)
+- facteur : >= 80 -> 0.60 ; >= 30 -> 0.80 ; sinon 1.0
+- frais = round(base * facteur)
+
+## 3. Le revenu praticien (exemples)
+
+| Seances/mois (1 h) | Payantes | Frais plein | Frais -20 % | Frais -40 % | Total IVIA |
+|---:|---:|---:|---:|---:|---:|
+| 10 | 5 | 5 x 5 $ = 25 $ | 0 | 0 | 25 $ |
+| 40 | 35 | 30 x 5 $ = 150 $ | 5 x 4 $ = 20 $ | 0 | 170 $ |
+| 100 | 95 | 30 x 5 $ = 150 $ | 50 x 4 $ = 200 $ | 15 x 3 $ = 45 $ | 395 $ |
+| 200 | 195 | 30 x 5 $ = 150 $ | 50 x 4 $ = 200 $ | 115 x 3 $ = 345 $ | 695 $ |
+
+## 4. Les services rendus par seance
 
 | Service | Cout IVIA | Ce que le praticien recoit |
 |---|---:|---|
@@ -31,18 +46,19 @@ Comparaison marche : Shespace 20 %, Divan bleu 15 %, Headway ~10 %.
 | Stockage + analyse | 0,0015 $ | La seance entre dans l'historique et alimente les patterns |
 | Total | 0,055 $ | Trois livrables par seance |
 
-La commission correspond a une repartition reelle des services (art. 34 du Code de deontologie).
+Les frais fixes (3 $ / 5 $) correspondent a une repartition reelle des services
+(art. 34 du Code de deontologie) — plus surs juridiquement qu'une commission en %.
 
-## 4. Les deux regimes de praticiens
+## 5. Les deux regimes de praticiens
 
-### 4.1 Praticien independant (non reglemente)
+### 5.1 Praticien independant (non reglemente)
 
 - Encadre par IVIA : charte, formation, assurance responsabilite civile
 - Responsabilite partagee
 - Contrat de collaboration
 - IVIA verifie l'assurance
 
-### 4.2 Praticien d'ordre (psychologue, TS, psychoeducateur...)
+### 5.2 Praticien d'ordre (psychologue, TS, psychoeducateur...)
 
 - Encadre par son ordre professionnel
 - Responsabilite clinique exclusive du praticien
@@ -54,22 +70,19 @@ Lecon de la suspension Clic Sante (juillet 2026) : les plateformes qui melangent
 praticiens reglementes et non reglementes sans cadre clair se font rattraper.
 IVIA doit avoir deux regimes ecrits, deux contrats, deux assurances.
 
-## 5. La rentabilite
+## 6. La ventilation (deja codee)
 
-| Poste | Montant (40 seances/mois) |
-|---|---:|
-| Revenu commission | 225,00 $ |
-| Revenu socle | 79,00 $ |
-| Revenu total | 304,00 $ |
-| Cout outil | 2,20 $ |
-| Marge | 301,80 $ (99,3 %) |
+payment_orders porte deja :
+- platform_fee_cents (frais plateforme IVIA)
+- practitioner_share_cents (part reversee au praticien)
+- practitioner_user_id
 
-Ce que le praticien paie : 304 $ pour 40 seances, soit 7,60 $ par seance
-(contre 24 $ chez Shespace, 18 $ chez Divan bleu).
+billing.py fournit revenue_breakdown() : ttc, ht, taxes, frais_stripe, cout_ia,
+part_praticien, marge_ivia.
 
-## 6. Les add-ons (voir ARCHITECTURE_PLUGINS.md)
+## 7. Les add-ons (voir ARCHITECTURE_PLUGINS.md)
 
-Le socle reste a 79 $ + commission. Les add-ons sont des couches optionnelles :
+Le modele par seance reste inchange. Les add-ons sont des couches optionnelles :
 
 | Type | Exemple | Prix indicatif |
 |---|---|---:|
@@ -79,11 +92,8 @@ Le socle reste a 79 $ + commission. Les add-ons sont des couches optionnelles :
 | Pack de sources | Trauma, systemique, TCC | 9,90 $/mois |
 | Integration | Cal.com, LiveKit, export EHR | 19,90 $/mois |
 
-Marge sur les add-ons : > 90 %.
+## 8. Les questions ouvertes
 
-## 7. Les questions ouvertes
-
-- Le socle de 79 $ est-il obligatoire ou optionnel ?
-- La commission demarre-t-elle a la 1re seance ou apres un seuil ?
-- Les add-ons sont-ils factures mensuellement ou annuellement ?
-- La marketplace d'add-ons : maintenant ou plus tard ?
+- Les offres client (sas 29/39, journal solo, journal+praticien, conservation) ne sont pas encore dans OFFERS — a ajouter.
+- Le toggle admin is_offer_payant() permet de rendre une offre gratuite (mode test).
+- La taxe : settings.tax_registered (False sous 30 000 $) — basculer quand inscrit.
