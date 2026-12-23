@@ -17,7 +17,7 @@ et de deploiement, avec pour jalon principal 10 praticiens installes et 300 clie
 Le modele economique : des frais fixes par seance live (5 premieres gratuites/mois,
 puis 3 $ / 5 $, degressifs au volume), une option Journal cote client (14,90-19,99 $/mois),
 et une personnalisation facturee au praticien.
-La marge brute du socle est superieure a 95 % ; le point mort infrastructure est atteint
+La marge brute est superieure a 95 % ; le point mort infrastructure est atteint
 des le premier praticien.
 
 ## 2. Le probleme
@@ -72,10 +72,10 @@ ce que IVIA offre : un outil pour comprendre sa pratique, pas pour la gerer.
 | Personnalisation N1 | Praticien | 250 $ (forfait) | variable (temps de dev) |
 | Add-ons (9 packs) | Praticien | 9,90-19,90 $/mois | 86-100 % |
 
-Le point cle : le socle + la commission sont la colonne vertebrale —
+Le point cle : les frais fixes par seance live sont la colonne vertebrale —
 previsibles, recurrents, ils ne dependent pas du volume de seances.
 Le point mort infrastructure est atteint avec un seul praticien.
-La marge brute du socle est superieure a 95 % dans tous les scenarios.
+La marge brute est superieure a 95 % dans tous les scenarios.
 
 ## 6. La concurrence
 
