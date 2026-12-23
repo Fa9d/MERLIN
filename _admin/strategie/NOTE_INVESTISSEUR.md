@@ -14,8 +14,8 @@ Trois piliers :
 Ce que nous cherchons : un financement d'amorcage pour couvrir 18 mois de developpement
 et de deploiement, avec pour jalon principal 10 praticiens installes et 300 clients actifs.
 
-Le modele economique : un socle praticien (79 $/mois) + une commission degressive
-(10 % -> 5 % -> 2,5 %), une option Journal cote client (14,90-19,99 $/mois),
+Le modele economique : des frais fixes par seance live (5 premieres gratuites/mois,
+puis 3 $ / 5 $, degressifs au volume), une option Journal cote client (14,90-19,99 $/mois),
 et une personnalisation facturee au praticien.
 La marge brute du socle est superieure a 95 % ; le point mort infrastructure est atteint
 des le premier praticien.
@@ -66,8 +66,7 @@ ce que IVIA offre : un outil pour comprendre sa pratique, pas pour la gerer.
 
 | Source de revenu | Qui paie | Prix | Marge brute |
 |---|---|---:|---:|
-| Socle praticien | Praticien | 79 $/mois | 99 % |
-| Commission degressive | Praticien | 10/5/2,5 % (5,6 % moyen) | 99 % |
+| Frais fixes par seance live | Praticien | 5 gratuites/mois, puis 3 $ (30 min) / 5 $ (1 h), degressif -20 % / -40 % | 99 % |
 | Option Journal | Client | 14,90 $/mois (annuel) / 19,99 $/mois (mensuel) | 95-98 % |
 | Analyse LLM a l'usage | Praticien | 0,125 $/analyse | 60 % |
 | Personnalisation N1 | Praticien | 250 $ (forfait) | variable (temps de dev) |
@@ -189,16 +188,16 @@ du fondateur — il devient un cout reel au moment de l'embauche, autour de 10 p
 Le point critique : si vous valorisez votre temps a 50 $/h,
 la main-d'oeuvre de maintenance coute 1 450 $/mois.
 C'est ce cout qui determine le vrai point mort — pas l'infrastructure (30 $/mois).
-A 79 $ + commission, il faut environ 10 praticiens pour couvrir la main-d'oeuvre.
+A ~170 $/praticien/mois (40 seances 1 h), il faut environ 9 praticiens pour couvrir la main-d'oeuvre.
 
 ### C. Marge globale et par secteur
 
 | Scenario | Revenu/mois | Cout infrastructure | Cout main-d'oeuvre | Marge brute |
 |---|---:|---:|---:|---:|
-| 3 praticiens | 450 $ | 30 $ | 1 450 $ | -229 % (non rentable) |
-| 10 praticiens | 1 500 $ | 46 $ | 1 450 $ | 0 % (point mort) |
-| 25 praticiens | 3 750 $ | 95 $ | 1 450 $ | 59 % |
-| 50 praticiens | 7 500 $ | 150 $ | 1 450 $ | 79 % |
+| 3 praticiens | 510 $ | 30 $ | 1 450 $ | -184 % (non rentable) |
+| 10 praticiens | 1 700 $ | 46 $ | 1 450 $ | 12 % |
+| 25 praticiens | 4 250 $ | 95 $ | 1 450 $ | 64 % |
+| 50 praticiens | 8 500 $ | 150 $ | 1 450 $ | 81 % |
 
 La marge brute depasse 75 % a partir de ~45 praticiens.
 Le modele est structurellement en marge forte, mais seulement a l'echelle.
