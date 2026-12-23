@@ -6,3 +6,6 @@ __pycache__/
 .env
 *.db
 
+
+# journal runtime
+app/data/orientation/journal_orientations.jsonl
