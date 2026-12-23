@@ -1,0 +1,290 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Les prix d'IVIA : le sas d'entrée, le Journal Solo, le Journal avec praticien, la conservation de l'historique. Des prix clairs, sans surprise.">
+  <title>IVIA — Prix</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>tailwind.config={theme:{extend:{colors:{forest:'#4A7C59',sage:'#8FB99A','forest-deep':'#2D6A4F',cream:'#FAFDF8',surface:'#F0F7F2',ink:'#1A2E1D',muted:'#4B6350',bdr:'#D4E8D0'},fontFamily:{heading:['"Lora"','Georgia','serif'],body:['"Raleway"','system-ui','sans-serif']}}}}</script>
+  <style>
+    body{font-family:'Raleway',system-ui,sans-serif;background:#FAFDF8;color:#1A2E1D;}
+    h1,h2,h3{font-family:'Lora',Georgia,serif;}
+    .card{background:#fff;border:1px solid #D4E8D0;border-radius:20px;padding:1.75rem;}
+    .card.featured{border-color:#2D6A4F;border-width:2px;}
+    .price{font-family:'Lora',Georgia,serif;font-weight:700;color:#2D6A4F;}
+    .fade-in{animation:fadeIn .4s ease both;}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  </style>
+  <script src="/shared/analytics.js" defer></script>
+</head>
+<body class="antialiased">
+
+  <!-- NAVBAR -->
+  <nav class="border-b border-bdr bg-white/80 backdrop-blur-sm sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between">
+      <a href="/" class="font-heading text-xl font-semibold text-forest-deep">IVIA</a>
+      <div class="flex items-center gap-3">
+        <a href="/reserver.html" class="bg-forest-deep text-white text-sm font-semibold px-4 py-2 rounded-[10px] hover:bg-forest transition-colors">Réserver une première écoute</a>
+        <a href="#" onclick="crisisFlow(); return false;" class="text-red-600 font-semibold text-sm hover:underline">Je suis en danger maintenant</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-4xl mx-auto px-5 py-14 sm:py-20">
+
+    <!-- INTRO -->
+    <div class="text-center mb-16 fade-in">
+      <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-4">Prix</p>
+      <h1 class="font-heading text-4xl sm:text-5xl font-bold text-ink leading-tight mb-6">Des prix clairs.<br>Pas de surprise.</h1>
+      <p class="text-lg text-muted leading-relaxed max-w-2xl mx-auto mb-4">
+        Tu sais ce que tu paies, et ce que tu ne paies pas. Tout est écrit ici — les prix, ce qui est inclus, ce qui ne l'est pas.
+      </p>
+      <p class="text-sm text-muted">Prix valides jusqu'au 31 décembre 2026.</p>
+    </div>
+
+    <!-- 1. SAS D'ENTRÉE -->
+    <section class="mb-16">
+      <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink mb-3">Le sas d'entrée</h2>
+      <p class="text-muted leading-relaxed mb-8 max-w-2xl">
+        La première séance avec un praticien. Deux formats — le compte rendu écrit, ou quinze minutes en direct. Le même prix.
+      </p>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="card">
+          <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-2">Séance seule</p>
+          <p class="price text-3xl mb-1">29 $</p>
+          <p class="text-sm text-muted mb-4">Paiement unique</p>
+          <ul class="text-sm text-ink space-y-2 mb-5">
+            <li>• Audit (compte rendu écrit) <strong>ou</strong> séance expresse de 15 min</li>
+            <li>• Enregistrement et transcription</li>
+            <li>• Le praticien répond sous 48 h (audit)</li>
+          </ul>
+          <a href="/reserver.html" class="block text-center bg-forest-deep text-white font-semibold px-5 py-3 rounded-[12px] hover:bg-forest transition-colors">Choisir ce format</a>
+        </div>
+
+        <div class="card featured">
+          <p class="text-xs font-semibold uppercase tracking-widest text-forest-deep mb-2">Séance + Journal 30 jours</p>
+          <p class="price text-3xl mb-1">39 $</p>
+          <p class="text-sm text-muted mb-4">Paiement unique · économie de 4,90 $</p>
+          <ul class="text-sm text-ink space-y-2 mb-5">
+            <li>• Tout ce que la séance seule inclut</li>
+            <li>• <strong>30 jours de Journal</strong> inclus</li>
+            <li>• Le Journal s'ouvre immédiatement après la séance</li>
+          </ul>
+          <a href="/reserver.html" class="block text-center bg-forest-deep text-white font-semibold px-5 py-3 rounded-[12px] hover:bg-forest transition-colors">Choisir ce format</a>
+        </div>
+      </div>
+
+      <p class="text-xs text-muted mt-4">
+        Le client choisit le format — pas le prix. Le Journal s'ouvre dès la fin de la première séance.
+      </p>
+    </section>
+
+    <!-- 2. JOURNAL SOLO -->
+    <section class="mb-16">
+      <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink mb-3">Journal Solo</h2>
+      <p class="text-muted leading-relaxed mb-8 max-w-2xl">
+        Comprends tes états par toi-même. Tu écris, tu vocalises — le système t'analyse : événements, temporalité, émotions, patterns. Sans praticien, sans rendez-vous.
+      </p>
+
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="card">
+          <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-2">30 jours</p>
+          <p class="price text-2xl mb-1">3,90 $</p>
+          <p class="text-sm text-muted mb-4">30 dépôts inclus</p>
+          <p class="text-xs text-muted">0,13 $ par jour</p>
+        </div>
+        <div class="card featured">
+          <p class="text-xs font-semibold uppercase tracking-widest text-forest-deep mb-2">60 jours</p>
+          <p class="price text-2xl mb-1">7,50 $</p>
+          <p class="text-sm text-muted mb-4">60 dépôts inclus</p>
+          <p class="text-xs text-muted">0,125 $ par jour</p>
+        </div>
+        <div class="card">
+          <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-2">90 jours</p>
+          <p class="price text-2xl mb-1">10,50 $</p>
+          <p class="text-sm text-muted mb-4">90 dépôts inclus</p>
+          <p class="text-xs text-muted">0,117 $ par jour</p>
+        </div>
+      </div>
+
+      <p class="text-xs text-muted mt-4">
+        Dépôt par écrit ou en vocal. Le système analyse — sans validation humaine. Prolongation : 1,90 $ pour 10 jours (+1 jour offert).
+      </p>
+    </section>
+
+    <!-- 3. JOURNAL + PRATICIEN -->
+    <section class="mb-16">
+      <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink mb-3">Journal + praticien</h2>
+      <p class="text-muted leading-relaxed mb-8 max-w-2xl">
+        Le Journal, avec un praticien qui valide, qui répond, et qu'on peut rencontrer. C'est le cœur d'IVIA.
+      </p>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="card featured">
+          <p class="text-xs font-semibold uppercase tracking-widest text-forest-deep mb-2">Annuel</p>
+          <p class="price text-3xl mb-1">14,90 $<span class="text-base font-normal text-muted">/mois</span></p>
+          <p class="text-sm text-muted mb-4">178,80 $ par an</p>
+          <ul class="text-sm text-ink space-y-2 mb-5">
+            <li>• 40 dépôts par mois</li>
+            <li>• Validation par le praticien</li>
+            <li>• Chat avec le praticien</li>
+            <li>• Rendez-vous (séances payées à part)</li>
+            <li>• 1ʳᵉ année de conservation incluse</li>
+          </ul>
+          <a href="/inscription.html" class="block text-center bg-forest-deep text-white font-semibold px-5 py-3 rounded-[12px] hover:bg-forest transition-colors">Réserver une première écoute</a>
+        </div>
+
+        <div class="card">
+          <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-2">Mensuel</p>
+          <p class="price text-3xl mb-1">19,99 $<span class="text-base font-normal text-muted">/mois</span></p>
+          <p class="text-sm text-muted mb-4">Sans engagement</p>
+          <ul class="text-sm text-ink space-y-2 mb-5">
+            <li>• Les mêmes services que l'annuel</li>
+            <li>• Sans engagement de durée</li>
+            <li>• 25,5 % plus cher que l'annuel</li>
+          </ul>
+          <a href="/inscription.html" class="block text-center bg-white border border-forest-deep text-forest-deep font-semibold px-5 py-3 rounded-[12px] hover:bg-surface transition-colors">Choisir le mensuel</a>
+        </div>
+      </div>
+
+      <p class="text-xs text-muted mt-4">
+        Le Journal+ (100 dépôts/mois) est disponible à 29,90 $/mois — sur demande.
+      </p>
+    </section>
+
+    <!-- 4. CONSERVATION -->
+    <section class="mb-16">
+      <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink mb-3">Conservation de l'historique</h2>
+      <p class="text-muted leading-relaxed mb-8 max-w-2xl">
+        La première année est incluse dans le sas. Après, tu choisis combien de temps tu veux garder ton histoire.
+      </p>
+
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="card">
+          <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-2">1 an</p>
+          <p class="price text-2xl mb-1">3,90 $<span class="text-base font-normal text-muted">/mois</span></p>
+          <p class="text-sm text-muted mb-3">12 mois de conservation</p>
+          <p class="text-xs text-muted">Prolongation : 29 $ pour +12 mois</p>
+        </div>
+        <div class="card">
+          <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-2">3 ans</p>
+          <p class="price text-2xl mb-1">7,50 $<span class="text-base font-normal text-muted">/mois</span></p>
+          <p class="text-sm text-muted mb-3">36 mois de conservation</p>
+          <p class="text-xs text-muted">Prolongation : 69 $ pour +36 mois</p>
+        </div>
+        <div class="card featured">
+          <p class="text-xs font-semibold uppercase tracking-widest text-forest-deep mb-2">Permanente</p>
+          <p class="price text-2xl mb-1">10,50 $<span class="text-base font-normal text-muted">/mois</span></p>
+          <p class="text-sm text-muted mb-3">Conservation illimitée</p>
+          <p class="text-xs text-muted">Ton histoire reste. Toujours.</p>
+        </div>
+      </div>
+
+      <p class="text-xs text-muted mt-4">
+        Si tu arrêtes le Journal mais gardes la Conservation : accès en lecture seule. Si tu arrêtes la Conservation : tes données sont gelées 90 jours, puis supprimées — avec un rappel avant.
+      </p>
+    </section>
+
+    <!-- PROLONGATIONS -->
+    <section class="mb-16">
+      <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink mb-3">Prolongations</h2>
+      <p class="text-muted leading-relaxed mb-6 max-w-2xl">
+        Quand tu es plafonné, le service n'est jamais coupé. Tu prolonges — avec une prime.
+      </p>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm border border-bdr rounded-[12px] overflow-hidden">
+          <thead class="bg-surface text-ink">
+            <tr>
+              <th class="text-left px-4 py-3 font-semibold">Situation</th>
+              <th class="text-left px-4 py-3 font-semibold">Ce que tu achètes</th>
+              <th class="text-left px-4 py-3 font-semibold">Prix</th>
+              <th class="text-left px-4 py-3 font-semibold">Prime</th>
+            </tr>
+          </thead>
+          <tbody class="text-muted">
+            <tr class="border-t border-bdr">
+              <td class="px-4 py-3">Journal Solo plafonné</td>
+              <td class="px-4 py-3">+10 jours</td>
+              <td class="px-4 py-3">1,90 $</td>
+              <td class="px-4 py-3">+1 jour offert</td>
+            </tr>
+            <tr class="border-t border-bdr">
+              <td class="px-4 py-3">Journal + praticien plafonné</td>
+              <td class="px-4 py-3">+10 dépôts</td>
+              <td class="px-4 py-3">3,90 $</td>
+              <td class="px-4 py-3">+1 dépôt offert</td>
+            </tr>
+            <tr class="border-t border-bdr">
+              <td class="px-4 py-3">Conservation — 12 mois</td>
+              <td class="px-4 py-3">+12 mois</td>
+              <td class="px-4 py-3">29 $</td>
+              <td class="px-4 py-3">—</td>
+            </tr>
+            <tr class="border-t border-bdr">
+              <td class="px-4 py-3">Conservation — 36 mois</td>
+              <td class="px-4 py-3">+36 mois</td>
+              <td class="px-4 py-3">69 $</td>
+              <td class="px-4 py-3">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- MENTIONS LÉGALES -->
+    <section class="mb-16">
+      <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink mb-3">Mentions</h2>
+      <div class="card">
+        <div class="space-y-4 text-sm text-muted leading-relaxed">
+          <p><strong class="text-ink">Prix.</strong> Tous les prix sont en dollars canadiens (CAD). Les prix affichés sont valides jusqu'au 31 décembre 2026. Le prix fixé et la période de validité sont indiqués pour chaque forfait.</p>
+          <p><strong class="text-ink">Non inclus dans les forfaits.</strong> L'analyse LLM à l'usage est facturée à 0,125 $ par analyse. Les prolongations et les crédits supplémentaires sont facturés séparément (voir le tableau ci-dessus). Les séances avec un praticien (hors sas d'entrée) sont payées à part.</p>
+          <p><strong class="text-ink">Restrictions.</strong> Les tarifs annuels supposent un engagement de 12 mois. Le Journal Solo et le Journal + praticien sont réservés aux personnes majeures. Le sas d'entrée est offert une seule fois par personne.</p>
+          <p><strong class="text-ink">Frais additionnels.</strong> Aucun frais de traitement de paiement n'est ajouté. Les taxes applicables sont ajoutées au moment du paiement selon la législation en vigueur.</p>
+          <p><strong class="text-ink">Ce que nous ne faisons pas.</strong> IVIA n'est pas un service d'urgence. En cas de danger immédiat, appelez le 911. Pour toute détresse, le 988 (24/7) ou le 811 option 2.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <div class="text-center">
+      <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink mb-4">On commence par où ?</h2>
+      <p class="text-muted leading-relaxed mb-8 max-w-xl mx-auto">
+        La première séance est la porte d'entrée. Après, tu choisis — le Journal, ou rien. Sans pression.
+      </p>
+      <a href="/reserver.html" class="inline-block bg-forest-deep text-white font-semibold px-8 py-4 rounded-[14px] hover:bg-forest transition-colors text-lg">Réserver une première écoute</a>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-bdr py-10 px-5 mt-10">
+    <div class="max-w-2xl mx-auto text-center text-sm text-muted">
+      <p class="mb-2"><strong class="text-ink">IVIA</strong> — la maison du vivant · <a href="/" class="underline">ivia.quebec</a></p>
+      <p>En cas de détresse : <strong>811 option 2</strong> ou <strong>988</strong> (24/7). IVIA n'est pas un service d'urgence.</p>
+    </div>
+  </footer>
+
+  <script>
+  async function crisisFlow() {
+    try {
+      const r = await fetch('/api/v1/orientation', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          signaux: ['plan_suicidaire', 'moyens_letaux_disponibles']
+        }),
+      });
+      const data = await r.json();
+      alert(data.message || 'Appelle le 911.');
+    } catch (e) {
+      alert('Appelle le 911.');
+    }
+  }
+  </script>
+</body>
+</html>
